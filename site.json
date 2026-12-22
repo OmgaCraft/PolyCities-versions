@@ -1,0 +1,18 @@
+{
+  "phase": 4,
+  "versions": [
+    {
+      "version": "0.3.0",
+      "beta": false,
+      "date": "2026-12-22",
+      "notes": "### Français\n\n- Ta ville se construit : fonde-la, choisis son nom et sa difficulté, et regarde sortir de terre maisons, tours, boutiques, usines et bureaux.\n- Des familles s'installent, cherchent du travail et ont un avis sur tout : clique sur un bâtiment pour savoir ce qui leur plaît ou les fâche.\n- Fournis l'électricité, l'eau et les égouts : tout passe sous les rues.\n- Gère ton argent : impôts, dépenses, prévision et prêts, dans le panneau Finances (F).\n- De nouvelles constructions se débloquent quand la ville grandit. Le mode Bac à sable ouvre tout, avec un argent illimité.\n- Autant de villes que tu veux, sauvegardées toutes seules ou avec F5, à exporter pour un ami. Ton ancien monde est repris.\n- Trace tes premières routes : droites, courbes, à main levée, en continu, en damier ou en rond-point.\n- Dix types de voies, du chemin de terre à l’autoroute, avec ponts, carrefours et passages piétons automatiques.\n- L’aimant aligne tes rues, et l’aperçu montre la longueur, la pente et le prix avant de construire.\n- Peins des zones le long des routes : habitations, commerces, industrie et bureaux.\n- Améliore ou démolis une rue d’un clic, et annule tes propres actions avec Ctrl+Z.\n- À plusieurs, chacun voit en direct ce que l’autre dessine. Tous les joueurs doivent avoir cette version.\n\n### English\n\n- Your city gets built: found it, pick its name and difficulty, and watch houses, towers, shops, factories and offices rise.\n- Families move in, look for work and have opinions on everything: click a building to see what pleases or upsets them.\n- Supply power, water and sewage: it all runs under the streets.\n- Manage your money: taxes, expenses, forecast and loans, in the Finances panel (F).\n- New things unlock as the city grows. Sandbox mode opens everything, with unlimited money.\n- As many cities as you like, saved automatically or with F5, and exportable for a friend. Your old world is carried over.\n- Draw your first roads: straight, curved, freehand, continuous, in a grid or as a roundabout.\n- Ten kinds of roads, from dirt track to highway, with automatic bridges, junctions and crossings.\n- Snapping lines up your streets, and the preview shows length, slope and price before you build.\n- Paint zones along roads: homes, shops, industry and offices.\n- Upgrade or demolish a street in one click, and undo your own actions with Ctrl+Z.\n- Playing together, everyone sees live what the others are drawing. All players need this version.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.3.0",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.3.0/Polychrome-City-Setup-0.3.0.exe",
+        "name": "Polychrome-City-Setup-0.3.0.exe",
+        "size": 113046952,
+        "sha256": "8dd62694c8455086f1e8c561bddf94f0b0c10a58854325dd67f0e708872b51c7"
+      }
+    }
+  ]
+}
