@@ -2,6 +2,19 @@
   "phase": 7,
   "versions": [
     {
+      "version": "0.4.1",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- Jouer avec un ami par Internet : dans la fenêtre du code, un bouton demande à ta box d’ouvrir le passage. Si elle refuse, le jeu explique quoi faire. Vous devez avoir tous les deux cette version.\n- Tes bâtiments (école, caserne, centrale…) se posent maintenant sur les maisons, commerces et usines, qui sont démolis à leur place.\n- Les agrandissements se choisissent dans la fiche du bâtiment, plus dans un menu à part.\n- Des guides pour tracer tes rues : les cases à bâtir s’affichent pendant le tracé et une ligne rose montre où passer pour ne perdre aucune place.\n- Change le nom de ta ville quand tu veux : clique dessus en haut de l’écran.\n- Des flèches au sol montrent le sens des rues à sens unique.\n- La vue « Air » montre d’où vient le vent.\n- La limite de ton terrain se voit aussi sous la neige, et le bord de la région est tracé au sol.\n- Corrigé : les virages en lacet sur une pente n’ont plus de trous et le sol ne passe plus à travers.\n- Corrigé : les falaises du désert ne sont plus en zigzag.\n- Corrigé : les abribus ne se posent plus dans un arbre ou un lampadaire.\n- Corrigé : les phares éclairent devant les voitures, bus et camions.\n- Corrigé : un carrefour pouvait manquer à l’ouverture d’une ville.\n\n### English\n\n- Play with a friend over the Internet: a button next to the code asks your router to open the way. If it refuses, the game explains what to do. You both need this version.\n- Your buildings (school, fire station, power plant…) can now go on top of houses, shops and factories, which are demolished to make room.\n- Extensions are chosen in the building’s own panel, no longer in a separate menu.\n- Guides for drawing streets: building plots show while you draw, and a pink line shows where to go so no space is lost.\n- Rename your city whenever you like: click its name at the top of the screen.\n- Arrows on the ground show the direction of one-way streets.\n- The “Air” view shows where the wind comes from.\n- The edge of your land also shows under snow, and the edge of the region is drawn on the ground.\n- Fixed: hairpin bends on slopes no longer have holes, and the ground no longer pokes through.\n- Fixed: desert cliffs are no longer jagged.\n- Fixed: bus shelters no longer stand inside a tree or a lamp post.\n- Fixed: headlights light the road ahead of cars, buses and trucks.\n- Fixed: a junction could be missing when opening a city.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.4.1",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.4.1/Polychrome-City-Setup-0.4.1.exe",
+        "name": "Polychrome-City-Setup-0.4.1.exe",
+        "size": 113286806,
+        "sha256": "5f19bf1b03d2aa63bffc3a73d46b56f8dbacabc21a9c6ee2c3563e7be5b8e3c0"
+      }
+    },
+    {
       "version": "0.4.0",
       "beta": false,
       "date": "2026-12-23",
