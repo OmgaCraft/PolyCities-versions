@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "0.6.0",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- Quatre zones seulement : logements, commerces, industrie et bureaux. Les maisons deviennent des immeubles, puis des tours, quand le quartier est heureux et que la rue est assez large.\n- Une région immense : toutes les villes sont sur le même grand terrain, reliées par une route où roulent des voitures.\n- Tu vois les villes voisines grandir en direct, rue par rue. Va les survoler avec la caméra, ou avec le bouton « Survoler la région ».\n- Chaque ville avance à son rythme : mets en pause ou accélère sans gêner les autres. L’hôte peut revenir à une vitesse commune.\n- Une nouvelle ville commence au bord de la route régionale, avec sa porte d’entrée offerte : les échanges sont possibles dès le début.\n- Tes parties d’avant s’ouvrent toujours, avec leur terrain. Pour la grande région, commence une nouvelle partie. Tout le monde doit avoir cette version pour jouer ensemble.\n\n### English\n\n- Only four zones: homes, shops, industry and offices. Houses turn into buildings, then towers, when the area is happy and the street is wide enough.\n- A huge region: all cities share the same large land, linked by a road with cars on it.\n- Watch neighbouring cities grow live, street by street. Fly over them with the camera, or with the “Fly over the region” button.\n- Each city goes at its own pace: pause or speed up without disturbing others. The host can go back to a shared speed.\n- A new city starts beside the regional road, with a free entrance gate: trading is possible from the start.\n- Your earlier games still open, with their land. For the huge region, start a new game. Everyone needs this version to play together.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.6.0",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.6.0/Polychrome-City-Setup-0.6.0.exe",
+        "name": "Polychrome-City-Setup-0.6.0.exe",
+        "size": 113358752,
+        "sha256": "d30eae4347dc21bf8db170e60082c94e9d6ddab2fbb818ff9a06a1a82cbdafb5"
+      }
+    },
+    {
       "version": "0.5.0",
       "beta": false,
       "date": "2026-12-23",
