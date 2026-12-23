@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "0.7.1",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- Après une catastrophe ou un incendie, plus rien ne te demande de reconstruire. Les décombres restent en place : enlève-les avec Démolir, d’un clic ou en glissant, gratuitement. La ville rebâtit ensuite toute seule.\n- Seuls les bâtiments publics détruits peuvent être reconstruits d’un clic, à moitié prix.\n- Change d’avis pendant un événement (festival, grève, canicule…) : bouton « Changer », tant qu’il n’est pas fini. Tu ne paies que le temps qui reste.\n- La pluie tombe vraiment au hasard sur l’eau : plus de ronds alignés.\n\n### English\n\n- After a disaster or a fire, nothing asks you to rebuild any more. Rubble stays in place: clear it with Demolish, by clicking or dragging, free of charge. The city then builds again by itself.\n- Only destroyed public buildings can be rebuilt in one click, at half price.\n- Change your mind during an event (festival, strike, heatwave…): use “Change” until it ends. You only pay for the time left.\n- Rain now falls at random on water: no more lined-up rings.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.7.1",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.7.1/Polychrome-City-Setup-0.7.1.exe",
+        "name": "Polychrome-City-Setup-0.7.1.exe",
+        "size": 113388730,
+        "sha256": "bae9d5966f2f488fa314ce5154ec56706f43937774896efd1a7e884797cba8df"
+      }
+    },
+    {
       "version": "0.7.0",
       "beta": false,
       "date": "2026-12-23",
