@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "0.5.0",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- Chaque palier se fête : feux d’artifice, montgolfières, et une fenêtre qui montre tout ce que tu viens de débloquer.\n- Des événements animent ta ville : festival, match, marché de Noël, canicule, grève, visite officielle… Certains te demandent de choisir, et les conséquences sont affichées avant.\n- Six catastrophes : incendie, tornade, séisme, inondation, météorite et canards géants. Une alerte te prévient, tu peux ouvrir les abris, puis tout reconstruire d’un clic. Leur fréquence se règle, et on peut les couper.\n- Un bouton « Objectifs » (touche O) : missions facultatives de tes conseillers, défi de la semaine et 27 succès.\n- Huit monuments à construire en quatre étapes, à partir de 70 000 habitants (tout de suite dans le bac à sable).\n- Quatre grands projets régionaux payés à plusieurs : aéroport international, parc solaire géant, centre spatial et parc d’attractions.\n- Entre amis, vous pouvez vous envoyer des catastrophes, seulement si vous l’avez tous les deux accepté.\n- Dans le bac à sable, tu déclenches la catastrophe de ton choix.\n- Tout le monde doit avoir cette version pour jouer ensemble. Tes villes d’avant s’ouvrent, avec des catastrophes rares.\n\n### English\n\n- Every milestone is a party: fireworks, hot-air balloons, and a window showing everything you just unlocked.\n- Events bring your city to life: festival, match, Christmas market, heatwave, strike, official visit… Some ask you to choose, and the consequences are shown first.\n- Six disasters: fire, tornado, earthquake, flood, meteorite and giant ducks. An alert warns you, you can open the shelters, then rebuild everything in one click. You can set how often they happen, or turn them off.\n- A “Goals” button (O key): optional missions from your advisers, a weekly challenge and 27 achievements.\n- Eight monuments built in four stages, from 70,000 inhabitants (right away in sandbox).\n- Four great regional projects paid for together: international airport, giant solar park, space centre and theme park.\n- Friends can send each other disasters, only if both have agreed.\n- In sandbox, you trigger whichever disaster you like.\n- Everyone needs this version to play together. Your older cities still open, with rare disasters.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.5.0",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.5.0/Polychrome-City-Setup-0.5.0.exe",
+        "name": "Polychrome-City-Setup-0.5.0.exe",
+        "size": 113344187,
+        "sha256": "60c166f07355d26d1b8eaf7f5a24b3e6443086c56819b076c1655d8ed643702f"
+      }
+    },
+    {
       "version": "0.4.1",
       "beta": false,
       "date": "2026-12-23",
