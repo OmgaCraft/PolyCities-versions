@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "0.7.0",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- **Jouer à plusieurs sans toucher à sa box** : un code de 12 lettres, et les deux ordinateurs se relient directement. Tout le monde doit avoir cette version.\n- Des régions bien plus naturelles : rivières en méandres, ruisseaux, lacs aux rives découpées, îles, vallées et massifs de collines. Pour les voir, commence une nouvelle partie : tes villes gardent leur terrain.\n- Neuf bâtiments publics, dans Services puis Administration : mairie, bibliothèque, tribunal, musée, préfecture, ambassade, deux ministères et le parlement. Presque tous aident la ville entière.\n- Déplace un bâtiment de la ville : clique dessus, puis « Déplacer ». Ses agrandissements le suivent.\n- Les coins où deux rues se rejoignent se construisent enfin, avec des bâtiments à leur taille.\n- Les virages en épingle sur les pentes sont de vraies courbes de montagne : plus de longues pointes ni de marches. Les routes de tes villes sont corrigées à l’ouverture.\n\n### English\n\n- **Play together without touching your router**: a 12-letter code, and the two computers connect directly. Everyone needs this version.\n- Far more natural regions: winding rivers, streams, ragged lakes, islands, valleys and groups of hills. Start a new game to see them: your cities keep their land.\n- Nine public buildings, under Services then Administration: town hall, library, courthouse, museum, prefecture, embassy, two ministries and the parliament. Almost all of them help the whole city.\n- Move a city building: click it, then “Move”. Its extensions follow.\n- Corners where two streets meet are finally built on, with buildings that fit.\n- Hairpin bends on slopes are now real mountain curves: no more long spikes or steps. Roads in your cities are fixed when you open them.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.7.0",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.7.0/Polychrome-City-Setup-0.7.0.exe",
+        "name": "Polychrome-City-Setup-0.7.0.exe",
+        "size": 113387137,
+        "sha256": "a7ee637237f30daf647b06c65d21017ea789b000d643fe5f3556714b81c71835"
+      }
+    },
+    {
       "version": "0.6.0",
       "beta": false,
       "date": "2026-12-23",
