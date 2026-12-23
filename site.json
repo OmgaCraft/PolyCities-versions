@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "0.8.0",
+      "beta": false,
+      "date": "2026-12-23",
+      "notes": "### Français\n\n- À plusieurs, chacun dirige sa propre ville : personne d’autre ne peut y entrer. Si un ami rejoint une partie prévue pour une seule ville, la région s’agrandit pour lui.\n- Un maire peut laisser sa ville avec « Libérer » : elle reste telle quelle, et un autre joueur peut la reprendre. L’hôte peut aussi libérer la ville d’un absent.\n- Nouveau panneau « Admin » pour l’hôte (touche F4) : donner ou retirer de l’argent, déclencher ou arrêter une catastrophe, tout remettre debout, lancer un événement ou un feu d’artifice, choisir la météo, passer au palier suivant, écrire à tous. Pour une ville, ou pour toutes.\n- Dans la fenêtre Région, l’onglet « Journal » remplace « Équipe » et garde la trace de ce que fait l’hôte.\n- Les codes d’invitation et les adresses sont cachés, au cas où tu montres ton écran : un œil les affiche, et « Copier » marche sans les montrer.\n- Quand un joueur n’est plus là, le jeu dit pourquoi : déconnexion, problème serveur, problème joueur, expulsion, ou connexion perdue quand on ne peut pas savoir.\n\n### English\n\n- In multiplayer, everyone runs their own city: nobody else can enter it. If a friend joins a game made for a single city, the region grows for them.\n- A mayor can let go of their city with “Give up”: it stays as it is, and another player can take over. The host can also free the city of someone who left.\n- New “Admin” panel for the host (F4 key): give or take money, start or stop a disaster, put everything back up, launch an event or fireworks, pick the weather, jump to the next milestone, write to everyone. For one city, or for all of them.\n- In the Region window, the “Log” tab replaces “Team” and records what the host does.\n- Invite codes and addresses are hidden, in case you are sharing your screen: an eye shows them, and “Copy” works without revealing them.\n- When a player is gone, the game says why: logged out, server problem, player problem, kicked out, or connection lost when there is no way to tell.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v0.8.0",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v0.8.0/Polychrome-City-Setup-0.8.0.exe",
+        "name": "Polychrome-City-Setup-0.8.0.exe",
+        "size": 113391053,
+        "sha256": "4a23132215afe5d1325ea3ef55addd3c61fb68c593dd141906edd047f9c213fa"
+      }
+    },
+    {
       "version": "0.7.1",
       "beta": false,
       "date": "2026-12-23",
