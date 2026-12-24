@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "1.0.0-beta.1",
+      "beta": true,
+      "date": "2026-12-24",
+      "notes": "### Français\n\n- Première partie ? « Apprendre à jouer » te guide en onze petites leçons, dans ta vraie ville et à ton rythme. Tu peux passer une leçon, tout arrêter, ou recommencer depuis les options.\n- Deux nouveaux boutons, à l’accueil et dans le menu : le site du jeu et le Discord.\n- Une carte de la ville dans le coin de l’écran : clique dessus pour y aller (touche C pour la cacher).\n- Nouvel outil « Copier » dans les routes : prends un quartier de rues, tourne-le et repose-le ailleurs.\n- Toutes les touches se changent, dans Options, onglet Touches.\n- Onglet « Confort » : couleurs adaptées quand on distingue mal le rouge et le vert, ou le bleu et le jaune, contraste renforcé, moins de mouvements.\n- Pour les petits PC : réglage de la netteté et limite d’images par seconde.\n- « Mes villes » montre une image de chaque ville, et « Revenir en arrière » reprend une ancienne sauvegarde sans perdre les autres.\n- Des conseils pendant les chargements, et une page de crédits.\n- Si l’affichage plante, le jeu sauvegarde ta ville, l’explique et propose de se relancer. Le journal d’erreurs reste sur ton PC : tu peux le copier pour nous aider.\n- L’explication d’une jauge ne passe plus derrière un événement.\n\n### English\n\n- First game? “Learn to play” guides you through eleven small lessons, in your real city and at your own pace. You can skip a lesson, stop them all, or start again from the options.\n- Two new buttons, on the home screen and in the menu: the game’s website and Discord.\n- A city map in the corner of the screen: click it to go there (C key to hide it).\n- New “Copy” tool for roads: take a neighbourhood of streets, rotate it and place it elsewhere.\n- Every key can be changed, in Options, Keys tab.\n- “Comfort” tab: colours for red-green or blue-yellow blindness, high contrast, less motion.\n- For small PCs: a sharpness setting and a frame rate limit.\n- “My cities” shows a picture of each city, and “Go back” loads an older save without losing the others.\n- Tips while loading, and a credits page.\n- If the display crashes, the game saves your city, explains, and offers to restart. The error log stays on your PC: you can copy it to help us.\n- The explanation of a gauge no longer hides behind an event.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v1.0.0-beta.1",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v1.0.0-beta.1/Polychrome-City-Setup-1.0.0-beta.1.exe",
+        "name": "Polychrome-City-Setup-1.0.0-beta.1.exe",
+        "size": 113408149,
+        "sha256": "8bf38b850491ec6e2ce0dfaf734a0f194b9c5fbd0a4f89a41f285a8f8e4dec3d"
+      }
+    },
+    {
       "version": "0.8.0",
       "beta": false,
       "date": "2026-12-23",
