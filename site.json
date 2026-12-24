@@ -2,6 +2,19 @@
   "phase": 8,
   "versions": [
     {
+      "version": "1.0.0-beta.2",
+      "beta": true,
+      "date": "2026-12-24",
+      "notes": "### Français\n\n- Corrigé : en bêta, le jeu se fermait tout seul à l’ouverture d’une ville, ancienne ou nouvelle. Aucune ville n’a été abîmée.\n\n### English\n\n- Fixed: in the beta, the game closed by itself when opening any city, old or new. No city was damaged.\n",
+      "page": "https://github.com/OmgaCraft/PolyCities-versions/releases/tag/v1.0.0-beta.2",
+      "installer": {
+        "url": "https://github.com/OmgaCraft/PolyCities-versions/releases/download/v1.0.0-beta.2/Polychrome-City-Setup-1.0.0-beta.2.exe",
+        "name": "Polychrome-City-Setup-1.0.0-beta.2.exe",
+        "size": 113408201,
+        "sha256": "fada1666fe595c3932faf670ab7f1862d7095b80bf8c7d59c8a7d0587990b805"
+      }
+    },
+    {
       "version": "1.0.0-beta.1",
       "beta": true,
       "date": "2026-12-24",
